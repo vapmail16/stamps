@@ -1,0 +1,13 @@
+# YOLO Dataset Configuration
+path: /Users/vikkasarunpareek/Desktop/AI/Projects/stamps/roboflow_training
+train: train/images
+val: valid/images
+test: test/images
+
+# Classes
+nc: 1  # number of classes
+names: ['stamp']  # class names
+
+# Dataset statistics
+# Total images: 171
+# Classes: 1 (stamp)

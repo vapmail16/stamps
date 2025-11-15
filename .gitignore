@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+*.so
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment & IDE
+.env
+*.env
+.venv/
+env/
+venv/
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Output folders
+/output/
+cropped_stamps/

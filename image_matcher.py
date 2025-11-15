@@ -1,0 +1,1 @@
+# Match cropped stamps against known references

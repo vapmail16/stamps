@@ -1,0 +1,1 @@
+# Insert processed stamp data into MongoDB
